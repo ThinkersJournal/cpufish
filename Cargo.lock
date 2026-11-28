@@ -597,9 +597,9 @@ checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
 name = "onemkl"
-version = "0.7.1"
+version = "0.8.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ad033b3c8e637c20b1a9de03520b7a3cf2725270cbed36f3cc30a053db6b95ee"
+checksum = "2a3345b00f30739e99929b089fbc3e19e2e684c4ca1c2bee48241154cae4927e"
 dependencies = [
  "num-complex",
  "num-traits",
@@ -608,9 +608,9 @@ dependencies = [
 
 [[package]]
 name = "onemkl-sys"
-version = "0.7.1"
+version = "0.8.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ab0f76541ede4ae0562f8f2f7786e495811aacfbcd1cad2d49a9bdb0d9c34a1b"
+checksum = "e5a717bb08aaf05aefe404fd99e65b16aceae6b1e637e5b84b1fb7db5f93b40f"
 dependencies = [
  "bindgen",
 ]

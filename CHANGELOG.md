@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.38 - 2026-11-28 (PM-allocated; non-breaking: `cpufish-onemkl` takes onemkl 0.7 -> 0.8.1; written by pm-assist from the diff)
+
+- `crates/cpufish-onemkl/Cargo.toml`: `onemkl` `0.7` -> `0.8.1` (0.8.1 is on crates.io, read 2026-11-28; 0.8.0 was never published). Not breaking: no `pub` item of any cpufish crate names an onemkl or aocl type (git grep over all non-test `*.rs` at main: 0 hits; control: 4 `pub use` lines in cpufish found by the same grep without the type filter); the lane's own call-site grep for the 0.8 breaking items (batch, pardiso, export, Sealed, unsafe) found 0 hits (control `mkl_gemm` at lib.rs:84) and its workspace tests had 0 failures. cpufish stays unpublished (a placeholder on crates.io).
+
 ## 0.0.37 - 2026-11-28 (PM-allocated; non-breaking: `cpufish-aocl` takes aocl-blas, aocl-blas-sys and aocl-types 0.2 -> 0.5.4; written by pm-assist from the diff)
 
 - `crates/cpufish-aocl/Cargo.toml`: `aocl-blas`, `aocl-blas-sys`, `aocl-types` `0.2` -> `0.5.4` (0.5.4 is on crates.io, read 2026-11-28: its `aocl-blas-sys` replaces the compile-time `rntm_t == 192` assert that failed the Windows BLIS 5.3.2 provider job by `size % 64 == 0`: measured by the aocl lane on AOCL 6.0.68 only; BLIS 5.3.2 itself unmeasured: this PR's provider job is that measurement). Not breaking: no `pub` item of cpufish names an aocl type (git grep over `crates/*/src`: 0 hits; 8 internal uses in `cpufish-aocl/src/lib.rs`). cpufish stays unpublished (a placeholder on crates.io).

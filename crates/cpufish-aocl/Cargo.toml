@@ -13,6 +13,6 @@ publish = false
 
 [dependencies]
 cpufish = { path = "../..", version = "0.0.38" }
-aocl-blas = "0.5.4"
-aocl-blas-sys = "0.5.4"
-aocl-types = "0.5.4"
+aocl-blas = "0.6.1"
+aocl-blas-sys = "0.6.1"
+aocl-types = "0.6.1"

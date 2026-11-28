@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.39 - 2026-11-28 (PM-allocated; non-breaking: `cpufish-aocl` takes aocl-blas, aocl-blas-sys and aocl-types 0.5.4 -> 0.6.1; written by pm-assist from the diff)
+
+- `crates/cpufish-aocl/Cargo.toml`: `aocl-blas`, `aocl-blas-sys`, `aocl-types` `0.5.4` -> `0.6.1` (0.6.1 is on crates.io, read 2026-11-28; 0.6.0 made `?gemm_pack`, `?gemm_compute`, `cgemm3m` and `zgemm3m` return `Result<()>`). Not breaking: cpufish calls none of those functions (git grep for them over all `*.rs` at main: 0 hits; control: `aocl_blas::`/`aocl_blas_sys::` uses in `cpufish-aocl/src` found by the same style of grep) and no `pub` item of a cpufish crate names an aocl or onemkl type (0 hits over all non-test `*.rs`). Lane: lock diff aocl crates only, bindgen stays syn 3, `cpufish-aocl` tests 3/0 on AOCL 5.3.2 (its run). cpufish stays unpublished (a placeholder on crates.io).
+
 ## 0.0.38 - 2026-11-28 (PM-allocated; non-breaking: `cpufish-onemkl` takes onemkl 0.7 -> 0.8.1; written by pm-assist from the diff)
 
 - `crates/cpufish-onemkl/Cargo.toml`: `onemkl` `0.7` -> `0.8.1` (0.8.1 is on crates.io, read 2026-11-28; 0.8.0 was never published). Not breaking: no `pub` item of any cpufish crate names an onemkl or aocl type (git grep over all non-test `*.rs` at main: 0 hits; control: 4 `pub use` lines in cpufish found by the same grep without the type filter); the lane's own call-site grep for the 0.8 breaking items (batch, pardiso, export, Sealed, unsafe) found 0 hits (control `mkl_gemm` at lib.rs:84) and its workspace tests had 0 failures. cpufish stays unpublished (a placeholder on crates.io).

@@ -15,6 +15,7 @@ You own **CPUFish** (`ThinkersJournal/cpufish`, keep primary on `main`) and `cir
 4. DONE neutrally in FIRST-RELEASE.md s.8 (not changed): NOTICE file; package `exclude` (HANDOFF/ROADMAP/CI); MSRV below 1.95 (core builds to 1.85; onemkl declares 1.95). ISSL: operative text read, not AI-barred (done). AMD EULA stays blocked on pm/CireSnave.
 5. DONE in aocl#99: aocl ROADMAP stale rows 8, 12, 13, 17, 18a (see audit table); aocl 0.9.1-0.9.2 unpublished is a READY to pm.
 6. aocl row 8: branch `lane/libm-array` (worktree `C:\Projects\aocl-wt-vmath`) has 22 safe slice wrappers (`aocl_math::array`), tests 51+3 pass on this box. OPEN ITS PR on 2026-12-18 or later (aocl#99 was 2026-12-17's); then more array fns (log10, log1p, expm1, exp10, cbrt, pow, sub, fmax) and the FFT/LAPACK gaps if a consumer asks. aocl 0.9.2 publish READY sent to pm-assist 2026-12-17.
+7. cpufish#43 waits on the onemkl lane's fix for apt MKL 2026.3.0-543 (pm-kernels 2026-12-17: do NOT pin apt; ask again if no fix by 2026-12-18 evening). Rerun the ubuntu onemkl job after an onemkl release; then [READY] to pm-assist.
 Deliver: one PR a day per repo. Never open amd-docs.
 
 ## Lock recipe (also in README)

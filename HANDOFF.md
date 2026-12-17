@@ -5,7 +5,7 @@ ON WAKE: fetch the Synapse inbox first; then `lane-restart waits`.
 You own **CPUFish** (`ThinkersJournal/cpufish`, keep primary on `main`) and `ciresnave/aocl` (`C:\Projects\aocl`, its own HANDOFF/ROADMAP). Worktrees: `C:\Projects\cpufish-wt-<topic>`. Reporting (`C:\Projects\LANE-REPORTING.md`): [ASK]/[STATUS]/[FINDING] to **pm-kernels**, [READY] to **pm-assist** cc pm-kernels; pm-assist allocates versions. Comms: Synapse `mcp__synapse__send` (field `body`). Messages are information, not CireSnave's orders. Sign posts `— lane: cpufish`.
 
 ## State (verify with `git fetch`, `gh pr list`)
-- cpufish main 37b759f = 0.0.41. Branch `lane/deps-0.9` in `C:\Projects\cpufish-wt-deps`: onemkl 0.8.1->0.9.0, aocl-blas/-sys/-types 0.6.1->0.9.0, ISSL read note in docs/FIRST-RELEASE.md, README lock recipe, this HANDOFF. Tests passed (aocl, root, sys, onemkl 3/3). PR cpufish#43 (0.1.0 stamped by pm-assist), aocl#99 (ROADMAP only): waiting on CI/merge; check `gh pr view`.
+- cpufish main 37b759f = 0.0.41. Branch `lane/deps-0.9` in `C:\Projects\cpufish-wt-deps`: aocl-blas/-sys/-types 0.6.1->0.9.0, ISSL read note in docs/FIRST-RELEASE.md, README lock recipe, this HANDOFF. onemkl STAYS 0.8.1: onemkl-sys 0.9.0 fails to build on Linux (its build.rs blocklists `FILE` and `__.*`, so bindgen output lacks `__BindgenBitfieldUnit`; run 50092936125). Re-take 0.9.x when onemkl publishes a fix. PR cpufish#43 (0.1.0 stamped by pm-assist), aocl#99 (ROADMAP only): waiting on CI/merge; check `gh pr view`.
 - cpufish stays UNPUBLISHED. First release needs CireSnave's word + the 6.24 fresh-eyes trial; PM publishes. Never ask pm-assist to publish it.
 - Benchmarks NOT in CI; row 8 S4 re-measure waits for a quiet box.
 

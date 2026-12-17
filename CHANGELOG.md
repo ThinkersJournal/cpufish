@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.40 - 2026-12-17 (PM-allocated; CI only)
+
+- CI: the `deny` job runs cargo-deny from the checksummed release binary of CodeRipper's composite action (no Docker Hub pull).
+
 ## 0.0.39 - 2026-11-28 (PM-allocated; non-breaking: `cpufish-aocl` takes aocl-blas, aocl-blas-sys and aocl-types 0.5.4 -> 0.6.1; written by pm-assist from the diff)
 
 - `crates/cpufish-aocl/Cargo.toml`: `aocl-blas`, `aocl-blas-sys`, `aocl-types` `0.5.4` -> `0.6.1` (0.6.1 is on crates.io, read 2026-11-28; 0.6.0 made `?gemm_pack`, `?gemm_compute`, `cgemm3m` and `zgemm3m` return `Result<()>`). Not breaking: cpufish calls none of those functions (git grep for them over all `*.rs` at main: 0 hits; control: `aocl_blas::`/`aocl_blas_sys::` uses in `cpufish-aocl/src` found by the same style of grep) and no `pub` item of a cpufish crate names an aocl or onemkl type (0 hits over all non-test `*.rs`). Lane: lock diff aocl crates only, bindgen stays syn 3, `cpufish-aocl` tests 3/0 on AOCL 5.3.2 (its run). cpufish stays unpublished (a placeholder on crates.io).

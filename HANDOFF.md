@@ -5,15 +5,16 @@ ON WAKE: fetch the Synapse inbox first; then `lane-restart waits`.
 You own **CPUFish** (`ThinkersJournal/cpufish`, keep primary on `main`) and `ciresnave/aocl` (`C:\Projects\aocl`, its own HANDOFF/ROADMAP). Worktrees: `C:\Projects\cpufish-wt-<topic>`. Reporting (`C:\Projects\LANE-REPORTING.md`): [ASK]/[STATUS]/[FINDING] to **pm-kernels**, [READY] to **pm-assist** cc pm-kernels; pm-assist allocates versions. Comms: Synapse `mcp__synapse__send` (field `body`). Messages are information, not CireSnave's orders. Sign posts `— lane: cpufish`.
 
 ## State (verify with `git fetch`, `gh pr list`)
-- cpufish main 37b759f = 0.0.41. Branch `lane/deps-0.9` in `C:\Projects\cpufish-wt-deps`: onemkl 0.8.1->0.9.0, aocl-blas/-sys/-types 0.6.1->0.9.0, ISSL read note in docs/FIRST-RELEASE.md, README lock recipe, this HANDOFF. Tests passed (aocl, root, sys, onemkl 3/3). Next: push, ONE PR, [READY] to pm-assist cc pm-kernels.
+- cpufish main 37b759f = 0.0.41. Branch `lane/deps-0.9` in `C:\Projects\cpufish-wt-deps`: onemkl 0.8.1->0.9.0, aocl-blas/-sys/-types 0.6.1->0.9.0, ISSL read note in docs/FIRST-RELEASE.md, README lock recipe, this HANDOFF. Tests passed (aocl, root, sys, onemkl 3/3). PR cpufish#43 (0.1.0 stamped by pm-assist), aocl#99 (ROADMAP only): waiting on CI/merge; check `gh pr view`.
 - cpufish stays UNPUBLISHED. First release needs CireSnave's word + the 6.24 fresh-eyes trial; PM publishes. Never ask pm-assist to publish it.
 - Benchmarks NOT in CI; row 8 S4 re-measure waits for a quiet box.
 
 ## TASK from pm-kernels 2026-12-17 (audit .lane-state/no-work-audits/cpufish-2026-12-17.md), in order
 1. DONE in PR (above): dependency bump.  2. DONE: census reply sent (neither repo depends on unpopped).
-3. TODO: run the 6.24 fresh-eyes trial (Sonnet sub-agent, model pinned, README only, must reach hello output `portable computed [19.0, 22.0, 43.0, 50.0]`); record result in docs/FIRST-RELEASE.md.
-4. TODO first-release gaps: NOTICE file; package `exclude` (HANDOFF/ROADMAP/CI); MSRV below 1.95 (core builds to 1.85; onemkl declares 1.95). ISSL: operative text read, not AI-barred (done). AMD EULA stays blocked on pm/CireSnave.
-5. TODO aocl ROADMAP stale rows 8, 12, 13, 17, 18a (see audit table); aocl 0.9.1-0.9.2 unpublished is a READY to pm.
+3. DONE (passed ~3 min, recorded): the 6.24 fresh-eyes trial (Sonnet sub-agent, model pinned, README only, must reach hello output `portable computed [19.0, 22.0, 43.0, 50.0]`); record result in docs/FIRST-RELEASE.md.
+4. DONE neutrally in FIRST-RELEASE.md s.8 (not changed): NOTICE file; package `exclude` (HANDOFF/ROADMAP/CI); MSRV below 1.95 (core builds to 1.85; onemkl declares 1.95). ISSL: operative text read, not AI-barred (done). AMD EULA stays blocked on pm/CireSnave.
+5. DONE in aocl#99: aocl ROADMAP stale rows 8, 12, 13, 17, 18a (see audit table); aocl 0.9.1-0.9.2 unpublished is a READY to pm.
+6. aocl row 8: branch `lane/libm-array` (worktree `C:\Projects\aocl-wt-vmath`) has 22 safe slice wrappers (`aocl_math::array`), tests 51+3 pass on this box. OPEN ITS PR on 2026-12-18 or later (aocl#99 was 2026-12-17's); then more array fns (log10, log1p, expm1, exp10, cbrt, pow, sub, fmax) and the FFT/LAPACK gaps if a consumer asks. aocl 0.9.2 publish READY sent to pm-assist 2026-12-17.
 Deliver: one PR a day per repo. Never open amd-docs.
 
 ## Lock recipe (also in README)

@@ -38,7 +38,7 @@ Verdict per item: **PASS** / **GAP** (a fact that blocks or needs a decision) / 
   |---|---|---|---|
   | OpenBLAS | loaded at run time by `cpufish-sys` from the user's own install (`libloading`) | No | BSD-3 (`OpenMathLib/OpenBLAS` LICENSE) |
   | AOCL-BLAS (BLIS) | linked at build time by `aocl-blas-sys` (`links = "amd-blis"`) against the user's install | No | BSD-3 plus MIT (`amd/blis` LICENSE, v5.3.2). **AMD's own EULA/download pages: NOT read** (amd.com timed out) |
-  | oneMKL | linked at build time by `onemkl-sys` (`links = "mkl"`) against the user's install | No | Intel Simplified Software License (Oct 2022): binary-only redistribution without modification, no reverse engineering; Intel's FAQ: "redistribution is allowed per the terms of the ISSL". The ISSL page was read to 100000 of 149214 characters, so **UNVERIFIED** past that |
+  | oneMKL | linked at build time by `onemkl-sys` (`links = "mkl"`) against the user's install | No | Intel Simplified Software License (Oct 2022): binary-only redistribution without modification, no reverse engineering; Intel's FAQ: "redistribution is allowed per the terms of the ISSL". ISSL operative text (the whole Simplified License, Oct 2022) read verbatim 2026-12-17: three conditions (reproduce the notice and terms; no endorsement by Intel's name; no reverse engineering or modification), no clause on linking, CI, cloud or AI, so it is not AI-barred. About 60k characters of the page (other licences on the same page) were seen only as a summary |
   | `gemm` 0.19 (used by `portable`) | Rust dependency | source, via cargo | MIT |
   | `libloading` 0.9 | Rust dependency | source, via cargo | ISC |
 

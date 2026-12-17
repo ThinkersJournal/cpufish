@@ -28,3 +28,4 @@ WAIT: issue sweep due (weekly; 0 issues, 0 open PRs at 2026-12-17) | check: gh i
 - `aocl-blas-sys` links at build time: a missing AOCL DLL kills the process before `probe()`.
 - Do not exclude workspace members yourself; `unpopped-cpu-c` and `onemkl*` crates are out of scope for edits. Never edit Fuel's repo.
 - Commits/PR bodies carry attribution lines.
+- Read the site terms for an AI or automation bar BEFORE fetching any licence or standard page (pm-kernels 2026-12-17; note the check in the row). Never open amd-docs.

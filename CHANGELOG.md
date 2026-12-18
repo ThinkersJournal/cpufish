@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0 - 2026-12-17 (allocated by pm-assist; **Breaking**: pre-1.0 dependency minor)
+
+- **Breaking:** `onemkl` 0.8.1 -> 0.9.0; `aocl-blas`, `aocl-blas-sys` and `aocl-types` 0.6.1 -> 0.9.0. Callers of `cpufish-aocl` and `cpufish-onemkl` get those versions' changes.
+
 ## 0.0.41 - 2026-12-17 (allocated by pm-assist; CI only)
 
 - CI: the `deny` job's cargo-deny action is repinned to the composite action's fixed defaults (`--all-features`, the Docker action's argument order).

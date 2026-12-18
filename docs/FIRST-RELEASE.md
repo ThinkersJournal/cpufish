@@ -17,8 +17,7 @@ Verdict per item: **PASS** / **GAP** (a fact that blocks or needs a decision) / 
   and transposes; there is no `provider.gemm(a, b)` convenience. The first example can only be `portable`, since a vendor
   provider needs its library installed.
 - **6.24 applies to cpufish** (PM ruling via pm-kernels, 2026-11-27: developer-facing, though not an Ant). **Fresh-eyes
-  trial: NOT yet run.** It goes after this PR merges (a Sonnet sub-agent, model pinned, given only the README, must reach
-  the example's output) and before the first non-placeholder release; its summary goes in the PR body or a follow-up.
+  trial: RUN 2026-12-17 (Sonnet sub-agent, README text only, git dep at 37b759f).** It reached `portable computed [19.0, 22.0, 43.0, 50.0]` first try in about 3 minutes (58 s cold build, ~40 crates). Friction it reported: no `cargo new` step; the git dependency is unpinned (follows `main`, no `rev`/`tag`); no minimum Rust version stated; BLAS terms (`m n k`, `lda`, `beta: 0.0` overwrites C) and why `available()` first is portable are unexplained; no link to API docs or a next step. (Its report that the snippets lacked code fences is void: the fences were dropped when the README was pasted into its prompt.) Planned as: a Sonnet sub-agent, model pinned, given only the README, must reach the example's output, and before the first non-placeholder release; its summary goes in the PR body or a follow-up.
 
 ## 2. Licences, NOTICE, and what is linked vs shipped
 
@@ -38,7 +37,7 @@ Verdict per item: **PASS** / **GAP** (a fact that blocks or needs a decision) / 
   |---|---|---|---|
   | OpenBLAS | loaded at run time by `cpufish-sys` from the user's own install (`libloading`) | No | BSD-3 (`OpenMathLib/OpenBLAS` LICENSE) |
   | AOCL-BLAS (BLIS) | linked at build time by `aocl-blas-sys` (`links = "amd-blis"`) against the user's install | No | BSD-3 plus MIT (`amd/blis` LICENSE, v5.3.2). **AMD's own EULA/download pages: NOT read** (amd.com timed out) |
-  | oneMKL | linked at build time by `onemkl-sys` (`links = "mkl"`) against the user's install | No | Intel Simplified Software License (Oct 2022): binary-only redistribution without modification, no reverse engineering; Intel's FAQ: "redistribution is allowed per the terms of the ISSL". The ISSL page was read to 100000 of 149214 characters, so **UNVERIFIED** past that |
+  | oneMKL | linked at build time by `onemkl-sys` (`links = "mkl"`) against the user's install | No | Intel Simplified Software License (Oct 2022): binary-only redistribution without modification, no reverse engineering; Intel's FAQ: "redistribution is allowed per the terms of the ISSL". ISSL operative text (the whole Simplified License, Oct 2022) read verbatim 2026-12-17: three conditions (reproduce the notice and terms; no endorsement by Intel's name; no reverse engineering or modification), no clause on linking, CI, cloud or AI, so it is not AI-barred. About 60k characters of the page (other licences on the same page) were seen only as a summary |
   | `gemm` 0.19 (used by `portable`) | Rust dependency | source, via cargo | MIT |
   | `libloading` 0.9 | Rust dependency | source, via cargo | ISC |
 
@@ -117,6 +116,12 @@ placeholders for `cpufish-aocl`, `cpufish-onemkl`, `cpufish-openblas`, `cpufish-
 reserved 2026-10-30). Read on 2026-11-27 before that ruling: both placeholders existed, the four others returned 404;
 UNVERIFIED by me after the PM's publish (not re-read). The placeholders' repository field was empty and can only change
 with a release.
+
+## 8. Packaging and MSRV findings (2026-12-17, facts only; the decisions are the PM's)
+
+- `cargo package --list -p cpufish` at `lane/deps-0.9` lists 32 entries, including `HANDOFF.md`, `ROADMAP.md`, `.github/` files, `deny.toml`, `Cargo.lock` and `tools/install-openblas.ps1`; no `exclude` is set; no `NOTICE` file is present (`git ls-files`: none). No binary library files appear in the list.
+- MSRV: unchanged from section 4: every crate declares 1.95; the core code built to 1.85 on 2026-11-27. Not re-measured today.
+- The fresh-eyes trial result is in section 1.
 
 ## Summary of what remains for the PM
 

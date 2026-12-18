@@ -76,6 +76,8 @@ cargo test -p cpufish-openblas # needs OpenBLAS
 
 CI runs every provider's tests against the real library on GitHub-hosted runners (Linux and Windows); those provider jobs run on every PR but are not among the 7 required checks on `main` (fmt, clippy, test on three OSes, doc, cargo deny); terms and pins are in `docs/NATIVE-LIBS.md` "Hosted CI". Benchmarks are not in CI: timings need a quiet machine and are run by hand.
 
+Moving one dependency in `Cargo.lock`: after merging main, `git checkout origin/main -- Cargo.lock`, then `cargo update -p <crate> --precise <version>`. A plain `cargo update -p` re-resolves bindgen to syn 2 and breaks CI (E0277); the lock diff must name only the target crates. Check `bindgen`'s dependency list: if it now says `syn 2.x` where main has `syn 3.x`, edit that one line back by hand (the recipe alone does not always hold; 2026-12-17).
+
 The crate names `cpufish` and `cpufish-sys` are reserved on crates.io at 0.0.0; the code here is not yet published.
 
 Licensed under MIT or Apache-2.0, at your option.

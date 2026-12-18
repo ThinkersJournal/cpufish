@@ -63,9 +63,9 @@ dependencies = [
 
 [[package]]
 name = "aocl-blas"
-version = "0.6.1"
+version = "0.9.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "da9acd9000dc10403be27b72771b7c04afa5769010df1db0ca62394113169fdd"
+checksum = "dbb5a32b26ab763b83e29f94dc00283cb297764e0744f243f3a5ab7b9f544d62"
 dependencies = [
  "aocl-blas-sys",
  "aocl-error",
@@ -74,36 +74,36 @@ dependencies = [
 
 [[package]]
 name = "aocl-blas-sys"
-version = "0.6.1"
+version = "0.9.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "49b7b4bc9359e7f938700f136aa93e2bdecaabf4305e44c411d6e76b2901a9dd"
+checksum = "8697a90e4aff4060db3cb719599566a70394da6b6cb39f25ec9222c7e55d9075"
 dependencies = [
  "aocl-build",
 ]
 
 [[package]]
 name = "aocl-build"
-version = "0.6.1"
+version = "0.9.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "97e6b5fbbb4f6ead62e205c0b9db429a127fa74abe4cf7e0d586a7c9fb7696d0"
+checksum = "f2518f34bdc536565dd8c294fa3525b0b520dcc068a9321c079c34532d1d5fda"
 dependencies = [
  "bindgen",
 ]
 
 [[package]]
 name = "aocl-error"
-version = "0.6.1"
+version = "0.9.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "79550e13abc855318fce9795c4800fa1fee20984b417655e9c45b5ad95c0667e"
+checksum = "3051d838b0755ea043a82a4a3442be5524e5d2aa237e9b721d5989aab4401c36"
 dependencies = [
  "thiserror 2.0.21",
 ]
 
 [[package]]
 name = "aocl-types"
-version = "0.6.1"
+version = "0.9.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3787e4ba62ccdcca4717217fee6c10bc8fc0964de2d856cf04b98278621b6863"
+checksum = "23c67ac8207c13bdab35b42d8562d249fdc65e8c13a5d73bc55b8e71309569f4"
 
 [[package]]
 name = "autocfg"
@@ -236,7 +236,7 @@ checksum = "1d07550c9036bf2ae0c684c4297d503f838287c83c53686d05370d0e139ae570"
 
 [[package]]
 name = "cpufish"
-version = "0.0.41"
+version = "0.1.0"
 dependencies = [
  "gemm",
  "thiserror 2.0.21",
@@ -244,7 +244,7 @@ dependencies = [
 
 [[package]]
 name = "cpufish-aocl"
-version = "0.0.41"
+version = "0.1.0"
 dependencies = [
  "aocl-blas",
  "aocl-blas-sys",
@@ -254,7 +254,7 @@ dependencies = [
 
 [[package]]
 name = "cpufish-bench"
-version = "0.0.41"
+version = "0.1.0"
 dependencies = [
  "clap",
  "cpufish",
@@ -265,7 +265,7 @@ dependencies = [
 
 [[package]]
 name = "cpufish-onemkl"
-version = "0.0.41"
+version = "0.1.0"
 dependencies = [
  "cpufish",
  "onemkl",
@@ -273,7 +273,7 @@ dependencies = [
 
 [[package]]
 name = "cpufish-openblas"
-version = "0.0.41"
+version = "0.1.0"
 dependencies = [
  "cpufish",
  "cpufish-sys",
@@ -281,7 +281,7 @@ dependencies = [
 
 [[package]]
 name = "cpufish-sys"
-version = "0.0.41"
+version = "0.1.0"
 dependencies = [
  "libloading 0.9.1",
  "thiserror 2.0.21",
@@ -596,9 +596,9 @@ checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
 name = "onemkl"
-version = "0.8.1"
+version = "0.9.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2a3345b00f30739e99929b089fbc3e19e2e684c4ca1c2bee48241154cae4927e"
+checksum = "2ef91c0a3643a38709664e78cb7ffef873b5e0bdb425e2198e932b9493e2c9f7"
 dependencies = [
  "num-complex",
  "num-traits",
@@ -607,9 +607,9 @@ dependencies = [
 
 [[package]]
 name = "onemkl-sys"
-version = "0.8.1"
+version = "0.9.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e5a717bb08aaf05aefe404fd99e65b16aceae6b1e637e5b84b1fb7db5f93b40f"
+checksum = "2c437b1499c6586c8833e13c1562fc175571baf4aae2fd3abfdf37e996a82d9e"
 dependencies = [
  "bindgen",
 ]

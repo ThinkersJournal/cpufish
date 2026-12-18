@@ -19,7 +19,7 @@ You own **CPUFish** (`ThinkersJournal/cpufish`, keep primary on `main`) and `cir
 Deliver: one PR a day per repo. Never open amd-docs.
 
 ## Lock recipe (also in README)
-After merging main: `git checkout origin/main -- Cargo.lock`, then `cargo update -p X --precise V`.
+After merging main: `git checkout origin/main -- Cargo.lock`, then `cargo update -p X --precise V`. Then check bindgen's deps in the lock still say `syn 3.x` (as main); `--precise` can flip it to syn 2 (E0277 on Linux); hand-edit it back.
 
 WAIT: issue sweep due (weekly; 0 issues, 0 open PRs at 2026-12-17) | check: gh issue list --repo ThinkersJournal/cpufish --state open | wake: 2026-12-24T00:00:00Z
 

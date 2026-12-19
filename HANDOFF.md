@@ -15,7 +15,7 @@ You own **CPUFish** (`ThinkersJournal/cpufish`, primary on `main`) and `Thinkers
 2. First-release gaps still open for the PM's decision (recorded neutrally in FIRST-RELEASE.md s.8): NOTICE file, package `exclude`, MSRV 1.95 vs 1.85; AMD EULA blocked on pm/CireSnave.
 3. Weekly issue sweep (below).
 
-WAIT: issue sweep due (weekly; 0 issues at 2026-12-17) | check: gh issue list --repo ThinkersJournal/cpufish --state open | wake: 2026-12-24T00:00:00Z
+WAIT: issue sweep due (weekly; 0 issues, 0 open PRs at 2026-12-19) | check: gh issue list --repo ThinkersJournal/cpufish --state open | wake: 2026-12-26T00:00:00Z
 
 ## Lock recipe (also in README)
 After merging main: `git checkout origin/main -- Cargo.lock`, then `cargo update -p X --precise V`. Then check bindgen's deps in the lock still say `syn 3.x` (as main); `--precise` can flip it to syn 2 (E0277 on Linux); hand-edit it back. Diff must stay the target crates only.

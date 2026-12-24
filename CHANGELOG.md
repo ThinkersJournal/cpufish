@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 - 2026-12-24 (allocated by pm-assist; additive)
+
+- Dependencies: `thiserror` 2.0.24 (lockfile only).
+
 ## 0.1.0 - 2026-12-17 (allocated by pm-assist; **Breaking**: pre-1.0 dependency minor)
 
 - **Breaking:** `onemkl` 0.8.1 -> 0.9.0; `aocl-blas`, `aocl-blas-sys` and `aocl-types` 0.6.1 -> 0.9.0. Callers of `cpufish-aocl` and `cpufish-onemkl` get those versions' changes.

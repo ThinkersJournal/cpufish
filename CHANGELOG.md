@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 - 2026-12-27 (allocated by pm-assist; additive)
+
+- Dependencies: lockfile refreshed to the newest compatible versions (lockfile only).
+
 ## 0.1.1 - 2026-12-24 (allocated by pm-assist; additive)
 
 - Dependencies: `thiserror` 2.0.24 (lockfile only).

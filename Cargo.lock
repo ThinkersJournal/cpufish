@@ -236,7 +236,7 @@ checksum = "8f7f11958434c85b6efac08f8299dc08bd263184ce080232e2168940cda4368e"
 
 [[package]]
 name = "cpufish"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "gemm",
  "thiserror 2.0.24",
@@ -244,7 +244,7 @@ dependencies = [
 
 [[package]]
 name = "cpufish-aocl"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "aocl-blas",
  "aocl-blas-sys",
@@ -254,7 +254,7 @@ dependencies = [
 
 [[package]]
 name = "cpufish-bench"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "clap",
  "cpufish",
@@ -265,7 +265,7 @@ dependencies = [
 
 [[package]]
 name = "cpufish-onemkl"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "cpufish",
  "onemkl",
@@ -273,7 +273,7 @@ dependencies = [
 
 [[package]]
 name = "cpufish-openblas"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "cpufish",
  "cpufish-sys",
@@ -281,7 +281,7 @@ dependencies = [
 
 [[package]]
 name = "cpufish-sys"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "libloading 0.9.1",
  "thiserror 2.0.24",
